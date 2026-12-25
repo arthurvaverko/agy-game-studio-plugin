@@ -1,0 +1,30 @@
+{
+  "name": "agy-game-studio-plugin",
+  "displayName": "Game Studio",
+  "version": "0.1.0",
+  "description": "Stage-gated multi-agent game studio with 12 personas, visual storyboard & asset review boards, and automated pipeline hooks.",
+  "logo": "assets/logo.svg",
+  "category": "Developer Tools",
+  "suggestedPrompts": [
+    "Initialize my Game Studio hub and start a new game concept",
+    "Show the Game Studio dashboard across all active projects",
+    "Generate storyboards and game assets for review in Creative"
+  ],
+  "keywords": [
+    "game-dev",
+    "game-studio",
+    "multi-agent",
+    "personas",
+    "subagents",
+    "storyboards",
+    "asset-pipeline",
+    "workflows"
+  ],
+  "author": {
+    "name": "Arthur Vaverko",
+    "url": "https://github.com/arthurvaverko"
+  },
+  "homepage": "https://github.com/arthurvaverko/agy-game-studio-plugin",
+  "repository": "https://github.com/arthurvaverko/agy-game-studio-plugin",
+  "license": "MIT"
+}

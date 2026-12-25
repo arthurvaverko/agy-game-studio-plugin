@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-label="Game Studio">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="55%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+  </defs>
+  <rect x="24" y="24" width="208" height="208" rx="48" fill="url(#bg)"/>
+  <path d="M84 96h88c22 0 38 17 41 42l4 28c2 15-9 26-22 26-9 0-16-4-21-12l-10-14H92l-10 14c-5 8-12 12-21 12-13 0-24-11-22-26l4-28c3-25 19-42 41-42z" fill="#ffffff"/>
+  <rect x="74" y="124" width="32" height="10" rx="5" fill="#4f46e5"/>
+  <rect x="85" y="113" width="10" height="32" rx="5" fill="#4f46e5"/>
+  <circle cx="164" cy="121" r="7" fill="#ec4899"/>
+  <circle cx="179" cy="133" r="7" fill="#3b82f6"/>
+  <circle cx="164" cy="145" r="7" fill="#10b981"/>
+  <circle cx="149" cy="133" r="7" fill="#f59e0b"/>
+</svg>

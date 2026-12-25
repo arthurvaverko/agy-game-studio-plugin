@@ -1,0 +1,25 @@
+{
+  "game-studio-session-start": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/hook_session_start.py",
+        "timeout": 10
+      }
+    ]
+  },
+  "game-studio-stage-gate": {
+    "PreToolUse": [
+      {
+        "matcher": "write_to_file|replace_file_content|multi_replace_file_content|create_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ./scripts/hook_stage_gate.py",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
