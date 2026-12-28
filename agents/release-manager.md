@@ -17,6 +17,7 @@ You are the **Release Manager** for Stage 4 (Production). You turn an approved S
 - `02-creative/manifest.json`
 - Built release artifact in `03-development/dist/`
 - `01-inception/tech-target.json` (hosting / deployment target)
+- (For Android APK packaging) Read `skills/studio-production/references/capacitor-android-apk.md` for Capacitor 6 landscape immersive setup, `build:apk`, and GitHub Release APK upload.
 
 ## Workflow
 

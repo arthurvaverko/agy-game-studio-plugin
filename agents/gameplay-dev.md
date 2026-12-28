@@ -17,6 +17,7 @@ You are the **Gameplay Engineer** for Stage 3 (Development). You implement the p
 - `01-inception/gdd.md`
 - `02-creative/manifest.json`
 - (On bug-fix passes) `03-development/bugs.json` and `03-development/qa-report.md`
+- (For 3D / mobile / combat-feel passes) Read `skills/studio-development/references/threejs-studio-architecture.md` for selective hit feedback (shake only on player damage, hitmarker/popups on enemy hits), counterplay/pity systems, pointer-lock WebView safety, and multi-touch joystick separation.
 
 ## Workflow
 

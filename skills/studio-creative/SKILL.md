@@ -15,6 +15,8 @@ description: >-
 ## Precondition
 Confirm `01-inception/GATE.json` has `"status": "approved"`. If not, stop and direct the Studio Head to complete Gate 1 first.
 
+> **3D / PBR / WebAudio Projects:** When `01-inception/tech-target.json` targets 3D (`threejs`, WebGL, or Blender `.glb` assets), read [`references/3d-assets-and-pbr.md`](references/3d-assets-and-pbr.md) before briefing `art-director`, `asset-artist`, or `audio-designer`.
+
 ## Workflow
 
 ### Step 1: Art Direction & Style Anchors (`art-director`)

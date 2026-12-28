@@ -17,6 +17,7 @@ You are the **Asset Artist** for Stage 2 (Creative). You produce every visual as
 - `02-creative/moodboard/*.png`
 - `02-creative/storyboards/storyboard.md`
 - (On revision rounds) `02-creative/art-review-notes.md` or Studio Head feedback
+- (For 3D / PBR / `.glb` projects) Read `skills/studio-creative/references/3d-assets-and-pbr.md` for Poly Haven 1K PBR sets, headless Blender articulated `.glb` exports, and uncompressed Quaternius/Kenney `.glb` normalization rules.
 
 ## Workflow
 

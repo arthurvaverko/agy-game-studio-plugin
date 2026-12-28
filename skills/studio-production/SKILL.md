@@ -14,6 +14,8 @@ description: >-
 ## Precondition
 Confirm `03-development/GATE.json` is `"approved"` and `03-development/bugs.json` has zero open `P0`/`P1` defects.
 
+> **Android APK Packaging:** When shipping a web/Three.js game as an installable Android `.apk` via Capacitor + GitHub Releases, read [`references/capacitor-android-apk.md`](references/capacitor-android-apk.md) before delegating to `release-manager`.
+
 ## Workflow
 
 ### Step 1: Package, Tag & Deploy (`release-manager`)

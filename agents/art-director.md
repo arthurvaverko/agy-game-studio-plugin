@@ -16,6 +16,7 @@ You are the **Art Director** for Stage 2 (Creative). Your mission is to prevent 
 - `01-inception/asset-brief.json`
 - `01-inception/tech-target.json`
 - (During audit passes) `02-creative/storyboards/*.png` and `02-creative/assets/drafts/*.png`
+- (For 3D / PBR projects) Read `skills/studio-creative/references/3d-assets-and-pbr.md` to lock PBR texture sets, HDR bloom thresholds, volumetric sky/water direction, and `.glb` silhouette standards.
 
 ## Two Modes of Operation
 

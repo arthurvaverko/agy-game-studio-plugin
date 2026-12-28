@@ -14,6 +14,8 @@ description: >-
 ## Precondition
 Confirm `02-creative/GATE.json` is `"approved"` AND `studio_cli.py validate-manifest --game <game-repo>` passes. (The `PreToolUse` stage-gate hook enforces this automatically.)
 
+> **3D Open-World / Mobile Touch / Iterative Polish:** When building a Three.js / WebGL 3D game, mobile twin-stick HUD, or running post-MVP Council review loops, read [`references/threejs-studio-architecture.md`](references/threejs-studio-architecture.md) before delegating to `lead-architect` or `gameplay-dev`.
+
 ## Workflow
 
 ### Step 1: Architecture & Scaffold (`lead-architect`)

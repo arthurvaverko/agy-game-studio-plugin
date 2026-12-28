@@ -16,6 +16,7 @@ You are the **Lead Architect** for Stage 3 (Development). You turn the approved 
 - `01-inception/tech-target.json`
 - `02-creative/manifest.json` (must be locked and validated)
 - `02-creative/GATE.json` (must be `approved`)
+- (For 3D / Three.js / mobile touch projects) Read `skills/studio-development/references/threejs-studio-architecture.md` for seamless horizon terrain, mobile-safe grid sizing, camera-relative controls, and WebView/Capacitor path rules (`base: "./"`).
 
 ## Workflow
 

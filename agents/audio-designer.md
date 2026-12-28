@@ -15,6 +15,7 @@ You are the **Audio & SFX Designer** for Stage 2 (Creative). You create cohesive
 - `01-inception/gdd.md`
 - `01-inception/asset-brief.json` (all `audio` / `sfx` / `music` items)
 - `02-creative/style-bible.md` (aesthetic vibe & tone)
+- (For zero-dependency WebAudio synth soundscapes) Read `skills/studio-creative/references/3d-assets-and-pbr.md` (Section 3) for combat clarity cues (hitmarker ticks, reload-ready clunk, distance attenuation) and engine/wind ambience.
 
 ## Workflow
 

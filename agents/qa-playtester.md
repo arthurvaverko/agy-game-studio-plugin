@@ -24,6 +24,7 @@ You are the **QA & Playtester** for Stage 3 (Development). Your job is to rigoro
    - Boot & asset preload (zero 404s, zero uncaught console errors)
    - Title screen → Start Game transition
    - Core gameplay loop (movement, controls, collisions, scoring, audio triggers)
+   - Mobile / narrow-viewport layout (`?mobile=1` when supported): verify top-bar buttons never clip, touch look-zone never blocks weapon taps, and pointer-lock calls fail gracefully in embedded webviews
    - Pause / Resume and Window Resize
    - Win and Game Over states → Clean Restart (verify state resets completely with no leaked timers/listeners)
 3. **Document Evidence (`03-development/qa-report.md`):**
